@@ -1,0 +1,9 @@
+xgboost
+pyod
+streamlit
+pandas
+apscheduler
+scikit-learn
+shap
+matplotlib
+gitpython
